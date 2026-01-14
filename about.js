@@ -2,17 +2,17 @@
 alert("Error please enter a valid password")   
 
 //write a script to display a following message on your web to the user
-alert("welcome to JS land.......\n       happy coding")
+alert("welcome to zay ecomerce       ")
 
 //write a script to display following message in sequence
 
-alert("welcome to JS land")
+alert("welcome to zay")
 
-alert("Happy Coding \n  prevent this page from creating additional dialogs")
+alert("Happy shoping \n  prevent this page for customer satisfaction")
 
  //generate the following message through console 
 
- var a ="Hello..... I can run JS through developer console"
+ var a ="Hello..... our branch give high discount on shoping"
 
  console.log(alert(a))
 
@@ -20,7 +20,7 @@ alert("Happy Coding \n  prevent this page from creating additional dialogs")
  //chapter 2
 
  //declare a varible called username 
- var username ="ahmed"
+ var username ="Rafay"
  //declare a variable called my name 
  var myname ="john"
  //assign hello world to variable message 
@@ -43,12 +43,12 @@ console.log(alert( "GRADE::" + studentGrade))
 
 //write a script to declare a message in one single variable 
 
-var PIZZA ="PIZZA\nPIZZ\nPIZ\nPI\nP"
+var PIZZA ="saylani\saylani\saylani\saylani\saylani"
 alert(PIZZA)
 
 //declare a varaible to show your email
 
-var email ="my email example@WMA-506669.com"
+var email ="my email example@WMA-xxxxxxx.com"
 alert(email)
 
 var book = "im trying to learn javascript through 'A SMARTER WAY TO LEARN JAVASCRIPT'  book."
@@ -58,12 +58,12 @@ alert(book)
 
 //declare a variable  clallee age and assssign it to alert box
 
-var age = "im 15 years old"
+var age = "im 19 years old"
 alert(age)
 
 //declare a variable to asisgn the number of times user has visisted the website and show it in alert box
 
-var usertime = "you have visited this website 28334837934 times "
+var usertime = "you have visited this website 34 times "
 alert(usertime)
 
 //chapter 5
